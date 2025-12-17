@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Chat.Application/Chat.Application.csproj" />
+    <Project Path="src/Chat.Domain/Chat.Domain.csproj" />
+    <Project Path="src/Chat.Infrastructure/Chat.Infrastructure.csproj" />
+    <Project Path="src/Chat.WebApi/Chat.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Chat.Application.Tests/Chat.Application.Tests.csproj" />
+    <Project Path="tests/Chat.Domain.Tests/Chat.Domain.Tests.csproj" />
+    <Project Path="tests/Chat.Infrastructure.Tests/Chat.Infrastructure.Tests.csproj" />
+    <Project Path="tests/Chat.WebApi.Tests/Chat.WebApi.Tests.csproj" />
+  </Folder>
+</Solution>
